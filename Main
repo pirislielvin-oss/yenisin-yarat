@@ -1,0 +1,10 @@
+public class Main
+public static void main(String[] args) {
+ String name = "Elvin";
+ int age = 30;
+ car myCar = new car("Toyota", "Camry", 2020);
+System.out.println("Name: " + name);
+System.out.println("Age: " + age);
+System.out.println("Car: " + myCar.make + " " + myCar.model + " " + myCar.year);
+    System.out.println("Hello, World!");
+}
